@@ -71,9 +71,3 @@ jobs:
         with:
           name: LiveSubAI-PC-EXE
           path: pc-windows/publish/LiveSubAI-PC.exe
-```[cite: 28]
-
-<ElicitationsGroup message="หากทำตามขั้นตอนบนมือถือแล้วติดตรงไหน แจ้งได้เลยครับ:">
-  <Elicitation label="หาปุ่ม Create new file ไม่เจอ" query="ผมเข้าโฟลเดอร์ .github/workflows/ บนมือถือแล้ว แต่หาปุ่ม Create new file ไม่เจอครับ ต้องกดตรงไหน"/>
-  <Elicitation label="แก้ทับไฟล์ .yml เดิมแทนได้ไหม" query="ผมจะกดแก้ทับไฟล์ .yml ตัวเดิมที่มีอยู่แล้วใน .github/workflows/ แทนการสร้างไฟล์ใหม่ได้ไหมครับ"/>
-</ElicitationsGroup>
